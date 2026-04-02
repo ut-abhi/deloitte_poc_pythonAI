@@ -1,0 +1,15 @@
+{
+  "urls": [
+    "https://techcrunch.com",
+    "https://en.wikipedia.org/wiki/OpenAI",
+    "https://www.bbc.com/news"
+  ],
+  "context_char_limit": 2000,
+  "rag_query": "news announcements products technology business highlights",
+  "rag_top_chunks": 5,
+  "chunk_size": 600,
+  "chunk_overlap": 120,
+  "groq_api_key_file": "secrets/groq_api_key.txt",
+  "groq_model": "llama-3.3-70b-versatile",
+  "write_reports": true
+}

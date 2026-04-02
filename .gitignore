@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+# Virtual environments
+.venv
+# Generated run artifacts (keep locally; optional to commit samples)
+output/
+# Secrets
+.env
+secrets/groq_api_key.txt
