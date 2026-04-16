@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Scraping & Summary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">◆</span>
+        <div>
+          <h1>Web Scraping</h1>
+          <p class="tagline">Summary</p>
+        </div>
+      </div>
+      <p class="hint">One address per line.</p>
+      <label class="label" for="urls">Sources</label>
+      <textarea id="urls" rows="10" placeholder="https://example.com"></textarea>
+      <div class="actions">
+        <button type="button" id="btn-load" class="btn secondary">Load saved list</button>
+        <button type="button" id="btn-run" class="btn primary">Run</button>
+      </div>
+      <div id="status" class="status" aria-live="polite"></div>
+    </aside>
+
+    <main class="main">
+      <header class="main-head">
+        <h2>Summary</h2>
+        <div id="meta" class="meta hidden"></div>
+      </header>
+      <div id="empty" class="empty-state">
+        <p>Run to see summaries and key points here.</p>
+      </div>
+      <div id="results" class="results"></div>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
